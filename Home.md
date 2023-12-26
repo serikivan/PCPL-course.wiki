@@ -11,7 +11,7 @@
 -  [Лабораторная работа №4-5](https://github.com/serikivan/PCPL-course/blob/main/lab_python_fp/Report.pdf)
 -  [Лабораторная работа №6](https://github.com/serikivan/PCPL-course/blob/main/lab_bot1/Report.pdf)
 
-## Рубежные контроли
+## Домашнее задание
 
 -  [Домашнее задание](https://github.com/serikivan/PCPL-course/blob/main/DZ/Report.pdf)
 
